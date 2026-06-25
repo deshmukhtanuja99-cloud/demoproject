@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .navbar{
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            background-color: azure;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        
+        .nameheading{
+            display: flex;
+        }
+        #demo{
+            color: orangered;
+        }
+
+        .navlinks a {
+             text-decoration: none;
+             padding: 20px;
+             color: black;
+        }
+
+        .btn button{
+            background-color: orangered;
+            border: none;
+            color: white;
+            border-radius: 10px;
+            height: 30px;
+            width: 100px;
+        }
+
+        .logo{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i{
+            font-size: 27px;
+            color: orange;
+        }
+
+        .hero-section{
+          background:linear-gradient(rgba(240, 4, 4, 0.5),rgba(97, 5, 244, 0.5)), url(abc.jpg);
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position: center;
+          height: 300px;
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          margin: 10px;
+          
+        }
+
+
+        .card{
+            background-color: antiquewhite;
+          border:1px solid blue ;
+          width: 300px;
+          height: 300px;
+          padding: 20px;
+          margin: 20px;
+          border-radius: 20px;
+        }
+        
+
+        .card img{
+      width:100% ;
+        }
+
+        .card h1, p{
+ padding-left: 50px;
+        }
+
+        .card button{
+            margin-left: 100px;
+            border: none;
+            background-color: yellow;
+        }
+        .parent{
+            display: flex;
+            justify-content: center;
+        }
+        .navlinks a:hover{
+           color: orange;
+        }
+
+        .card input:focus{
+            background-color: yellow;
+        }
+        .card:hover{
+            transform: scale(0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+
+<div class="logo">
+    <i class="fa-solid fa-apple-whole"></i>
+<div class="nameheading">
+<h1 id="demo">Quick</h1>
+<h1>Bite</h1>
+</div>
+
+</div>
+
+<div class="navlinks">
+<a href="navbardemo.html">Home</a>
+<a href="#">Resturants</a>
+<a href="#">Offer</a>
+<a href="#">TrackOrder</a>
+<a href="#">contact</a>
+</div>
+
+<div class="btn">
+    <button>Order Now</button>
+</div>
+
+    </div>
+
+
+    <div class="hero-section">
+    <h1>welcome to our website</h1>
+    <h4>satpur, nashik</h4>
+
+    </div>
+
+
+    <div class="parent">
+    <div class="card">
+    <img src="abc.jpg">
+    <h1>fullstack java</h1>
+    <p>frontend , backend framwork , and db</p>
+    <button>apply now</button>    
+    </div>
+
+
+    <div class="card">
+    <img src="abc.jpg">
+    <h1>fullstack python</h1>
+    <p>frontend , backend framwork , and db</p>
+    <input type="text" placeholder="enter the name">
+    <button>apply now</button>    
+    </div>
+
+    </div>
+</body>
+</html>
